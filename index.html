@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tonso | Portfolio 2026</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kenwheeler/slick@1.8.1/slick/slick-theme.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&family=Poppins:wght@600&display=swap">
+  <style>
+
+    * { 
+      box-sizing: border-box; 
+    }
+
+    html { 
+      scroll-behavior: smooth; 
+    }
+
+    body { 
+      margin: 0; 
+      background: #eef4f1; 
+      color: #1c2733; 
+      font-family: Nunito, Arial, sans-serif; 
+      font-size: 19px; 
+      line-height: 1.6; 
+    }
+
+    img { 
+      width: 100%; 
+      height: 100%; 
+      object-fit: contain; 
+    }
+
+    .personal { 
+      width: 249px; 
+      height: 249px; 
+      object-fit: cover; 
+      border-radius: 500px; 
+    }
+
+    h2 { 
+      display: inline-block; 
+      border-bottom: 3px solid #d4a72c; 
+      margin: 0 0 30px; 
+      font-family: Fredoka, Arial, sans-serif; 
+      font-size: 44px; 
+      font-weight: 600; 
+      line-height: 1.2; 
+    }
+
+    h3, .menu a, .tarjeta b { 
+      font-family: Poppins, Arial, sans-serif; 
+      font-weight: 600; 
+    }
+
+    h3 { 
+      font-size: 24px; 
+      line-height: 1.3; 
+    }
+
+    nav, header, section { 
+      border-bottom: 1px solid #1c2733; 
+    }
+
+    header, section { 
+      scroll-margin-top: 110px; 
+    }
+
+    section { 
+      padding: 80px 0; 
+    }
+
+    .caja { 
+      width: 100%; 
+      max-width: 1100px; 
+      margin: 0 auto; 
+      padding: 0 15px; 
+    }
+
+    .fila { 
+      display: flex; 
+      flex-wrap: wrap; 
+      align-items: center; 
+      gap: 15px; 
+    }
+
+    .centro { 
+      justify-content: center; 
+    }
+
+    .rejilla { 
+      display: flex; 
+      flex-wrap: wrap; 
+      justify-content: space-between; 
+      align-items: center; 
+      gap: 24px 0; 
+    }
+
+    .rejilla > * { 
+      width: 48%; 
+    }
+
+    nav { 
+      position: sticky; 
+      top: 0; 
+      z-index: 1; 
+      padding: 10px 0; 
+      background: #1e3a5f; 
+      border-bottom: 3px solid #d4a72c; 
+    }
+
+    .menu { 
+      justify-content: space-between; 
+    }
+
+    .menu a { 
+      color: white; 
+      text-decoration: none; 
+    }
+
+    .menu a:hover { 
+      color: #d4a72c; 
+    }
+
+    .menu .marca { 
+      font-family: Fredoka, Arial, sans-serif; 
+      font-size: 36px; 
+      color: #d4a72c; 
+    }
+
+    .portada { 
+      background: #1e3a5f; 
+    }
+
+    .portada img { 
+      display: block; 
+      height: auto; 
+      max-height: 90vh; 
+      object-fit: cover; 
+    }
+
+    .bloque { 
+      background: #dcebe3; 
+      border: 1px solid #2f7d6b; 
+      padding: 24px; 
+    }
+
+    .bloque h2 { 
+      font-size: 32px; 
+    }
+
+    .bloque p { 
+      margin: 16px 0 4px; 
+    }
+
+    .hueco { 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      overflow: hidden; 
+    }
+
+    .retrato { 
+      height: 250px; 
+    }
+
+    #gallery { 
+      background: linear-gradient(to bottom, #1e3a5f, #2f7d6b); 
+    }
+
+    .galeria { 
+      margin: 25px 0; 
+      padding: 25px 45px; 
+      color: white; 
+      text-align: center; 
+    }
+
+    .galeria h3 { 
+      display: inline-block; 
+      border-bottom: 3px solid #d4a72c; 
+    }
+
+    .galeria p { 
+      font-weight: 700; 
+    }
+
+    .obra { 
+      height: 50vh; 
+    }
+
+    .slick-slide { 
+      opacity: 50%; 
+    }
+
+    .slick-center { 
+      opacity: 100%; 
+    }
+
+    .slick-dots li button:before { 
+      color: white; 
+    }
+
+    .slick-dots li.slick-active button:before { 
+      color: #d4a72c; 
+    }
+
+    .barra { 
+      height: 24px; 
+      background: white; 
+    }
+
+    .barra div { 
+      height: 100%; 
+      background: #2f7d6b; 
+      color: white; 
+      text-align: center; 
+      line-height: 24px; 
+      font-size: 14px; 
+    }
+
+    .aparte { 
+      margin-top: 48px; 
+    }
+
+    .logo { 
+      width: 95px; 
+      height: 95px; 
+    }
+
+    .gracias { 
+      background: #2f7d6b; 
+      color: white; 
+      text-align: center; 
+    }
+
+    .gracias h2 { 
+      border: 0; 
+      margin: 0; 
+    }
+
+    .contacto { 
+      background: #1e3a5f; 
+      color: white; 
+      text-align: center; 
+    }
+
+    .contactos { 
+      display: flex; 
+      flex-direction: column; 
+      gap: 15px; 
+      max-width: 600px; 
+      margin: 0 auto; 
+    }
+
+    .tarjeta { 
+      display: flex; 
+      align-items: center; 
+      gap: 20px; 
+      padding: 20px; 
+      background: #dcebe3; 
+      color: #1e3a5f; 
+      text-align: left; 
+      border-bottom: 4px solid #d4a72c; 
+    }
+
+    .tarjeta .logo { 
+      width: 64px; 
+      height: 64px; 
+      flex-shrink: 0; 
+    }
+
+    .tarjeta b { 
+      display: block; 
+      font-size: 22px; 
+    }
+
+    @media (max-width: 992px) {
+      section { 
+        padding: 60px 0; 
+      }
+
+      h2 { 
+        font-size: 38px; 
+      }
+
+      .bloque h2 { 
+        font-size: 28px; 
+      }
+
+      .menu .marca { 
+        font-size: 30px; 
+      }
+
+      .galeria { 
+        padding: 20px 40px; 
+      }
+
+      .obra { 
+        height: 40vh; 
+      }
+
+      .logo { 
+        width: 80px; 
+        height: 80px; 
+      }
+    }
+
+    @media (max-width: 576px) {
+
+      section { 
+        padding: 48px 0; 
+      }
+
+      h2 { 
+        font-size: 32px; 
+      }
+
+      .bloque h2 { 
+        font-size: 26px; 
+      }
+
+      .menu { 
+        justify-content: center; 
+      }
+
+      .menu a { 
+        font-size: 16px; 
+      }
+
+      .menu .marca { 
+        order: -1; 
+        width: 100%; 
+        font-size: 28px; 
+        text-align: center; 
+      }
+
+      .rejilla > * { 
+        width: 100%; 
+      }
+
+      .bloque { 
+        padding: 16px; 
+      }
+
+      .retrato { 
+        height: 200px; 
+      }
+
+      .galeria { 
+        padding: 15px 35px; 
+      }
+
+      .obra { 
+        height: 30vh; 
+      }
+
+      .logo { 
+        width: 70px; 
+        height: 70px; 
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="caja fila menu">
+      <a href="#about">About me</a><a href="#gallery">Gallery</a>
+      <a class="marca" href="#inicio">Tonsooo</a>
+      <a href="#skills">Habilities</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header id="inicio" class="portada">
+    <img src="imagenes/Rainbow vomit.png" alt="Portada">
+  </header>
+
+  <main>
+
+    <section id="about"><div class="caja rejilla">
+      <div>
+        <h2>About Me</h2>
+        <p>Hi! I'm a 2D/3D Modeling and animation student with a huge passion for videogames, illustration and storytelling. I am a passionate and creative person who enjoys learning new skills,
+          introducing myself in new environments and improving my habbilities.</p>
+      </div>
+      <div class="hueco retrato"><img src="imagenes/Foto personal.jpeg" class="personal"></div>
+        <article class="bloque"><h2>Academic Background</h2>
+          <h3>- Higher Technician Degree in 2D/3D animation, videogames and Interactive environments (ONGOING)</h3>
+          <p>Understanding of the creation cycle for animations and videogames, 3D modelling software, animation
+          principles, web design and audiovisual postproduction.</p></article>
+        <article class="bloque"><h2>Proffesional Experience</h2>
+          <h3>Game Kitchen Intern</h3>
+          <p>3D Modelling, Rigging, and animating practices with facila expression presets.</p>
+          <h3>Enthariel Games Intern</h3>
+          <p>Social Media Marketing and Content Creation for social media. Game testing and bug reporting.</p></article>
+        <p>Other challengues I've faced are creating multiple comics, or participated in two game jams, one as Audio and Music producer, and the other as an 2D Artist and Animator.</p>
+      </div>
+      
+    </section>
+
+    <section id="gallery"><div class="caja"><h2>Gallery</h2>
+      <div class="galeria g2d">
+        <h3>2D</h3>
+        <div class="slides">
+          <div>
+            <div class="hueco obra"><img src="imagenes/Hombre_Lobo.png"></div>
+            <p>"Werewolf" - Original Drawing</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/Chimera_final render_frame.png"></div>
+            <p>"Chimera" - Original Drawing</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/tonso-kris-turnaround.png"></div>
+            <p>"Kris Turn Around" - Animation Project</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/tonso-navarro-alonso-boceto-enkidu.png"></div>
+            <p>"Enkidu Concept art" - Finals Project</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/tonso-navarro-alonso-boceto-gilgamesh.png"></div>
+            <p>"Gilgamesh Concept art" - Finals Project</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/Skippin hazard Sprites.png"></div>
+            <p>"Skippin Hazard Sprites" - Jamopithecus Game Jam</p>
+          </div>
+        </div>
+      </div>
+      <div class="galeria g3d">
+        <h3>3D</h3>
+        <div class="slides">
+          <div>
+            <div class="hueco obra"><img src="imagenes/tonso-enkidu.png"></div>
+            <p>"Enkidu Render" - Finals Project</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/Palacio.png"></div>
+            <p>"Ishtars Palace Render" - Finals Project</p>
+          </div>
+          <div>
+            <div class="hueco obra"><img src="imagenes/Cabeza.png"></div>
+            <p>"Final Head Model Render" - Game Kitchen Intern Project</p>
+          </div>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="caja"><h2>Skills</h2>
+      <div class="rejilla">
+        <article class="bloque"><h3>Artistic skills</h3>
+          <p>Modelling</p><div class="barra"><div style="width: 75%">75%</div></div>
+          <p>Texturing</p><div class="barra"><div style="width: 80%">80%</div></div>
+          <p>Illustration</p><div class="barra"><div style="width: 90%">95%</div></div>
+          <p>Coloring</p><div class="barra"><div style="width: 70%">70%</div></div>
+          <p>Illumination</p><div class="barra"><div style="width: 75%">75%</div></div>
+        </article>
+        <article class="bloque"><h3>Technical Skills</h3>
+          <p>Video Editing</p><div class="barra"><div style="width: 70%">70%</div></div>
+          <p>Image Editing</p><div class="barra"><div style="width: 65%">60%</div></div>
+          <p>Audio Design</p><div class="barra"><div style="width: 75%">75%</div></div>
+          <p>Motion Graphics</p><div class="barra"><div style="width: 70%">70%</div></div>
+          <p>Web designing</p><div class="barra"><div style="width: 65%">65%</div></div>
+        </article>
+      </div>
+      <h3 class="aparte">Programs</h3>
+      <p>I've learn through my years of studying and creating a lot of programs. Some of them are Blender, Clip Studio and Photoshop for illustration and editing, Premiere and After Effects for video editing, Unity, Sublime Text and Visual Studio Code for web design and more.</p>
+      <div class="fila centro">
+        <div class="logo hueco"><img src="logos/blender.png" ></div>
+        <div class="logo hueco"><img src="logos/Clip Studio.png"></div>
+        <div class="logo hueco"><img src="logos/Photoshop.png" ></div>
+        <div class="logo hueco"><img src="logos/Premiere.png" ></div>
+        <div class="logo hueco"><img src="logos/After-Effects.png" ></div>
+        <div class="logo hueco"><img src="logos/unity.png" ></div>
+        <div class="logo hueco"><img src="logos/Sublime text.png" ></div>
+        <div class="logo hueco"><img src="logos/Visual-studio-code.png"></div>
+      </div>
+    </div></section>
+
+    <section class="gracias"><h2>Thanks for checking me out!</h2></section>
+
+    <section id="contact" class="contacto"><div class="caja"><h2>Contact</h2>
+      <p>Want to work together or just say hi? Feel free to write me!</p>
+      <div class="contactos">
+        <a class="tarjeta" href="https://www.instagram.com/tonsooo_draws/">
+          <div class="logo hueco"><img src="logos/Instagram.png"></div>
+          <div><b>Instagram</b>@tonsooo_draws</div>
+        </a>
+        <a class="tarjeta" href="https://mail.google.com/mail/?view=cm&fs=1&to=goramu268@gmail.com" target="_blank" rel="noopener">
+          <div class="logo hueco"><img src="logos/Gmail.png"></div>
+          <div><b>Email</b>goramu268@gmail.com</div>
+        </a>
+        <a class="tarjeta" href="https://www.artstation.com/goramu_2683">
+          <div class="logo hueco"><img src="logos/Artstation.png"></div>
+          <div><b>ArtStation</b>@Tonso</div>
+        </a>
+        <a class="tarjeta" href="https://tonsooo.itch.io/">
+          <div class="logo hueco"><img src="logos/Itch.io.png"></div>
+          <div><b>Itch.io</b>@Tonsooo</div>
+        </a>
+      </div>
+    </div></section>
+
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script>
+
+    $('.slides').slick({
+      centerMode: true,
+      centerPadding: '17%',
+      dots: true,
+      responsive: [
+        { breakpoint: 992, settings: { centerPadding: '10%' } },
+        { breakpoint: 576, settings: { centerPadding: '0%' } }
+      ]
+    });
+
+  </script>
+</body>
+</html>
